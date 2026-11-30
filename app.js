@@ -10,7 +10,7 @@ const CONFIG = {
   // Tempel URL Web App Apps Script (berakhiran /exec) di sini.
   // Tidak ada kredensial di frontend; URL ini hanya endpoint publik.
   APPS_SCRIPT_URL: 'YOUR_APPS_SCRIPT_WEB_APP_URL',
-  WHATSAPP: '6281281886198',
+  WHATSAPP: '62881024723048',
   EMAIL: 'naracreativestudio.id@gmail.com',
   STORAGE_KEY: 'nara_brief_v7',
   TIMEOUT_MS: 20000
