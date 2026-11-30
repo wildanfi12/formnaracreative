@@ -1060,41 +1060,102 @@ input:focus, textarea:focus {
 }
 
 @media (max-width: 640px) {
-  :root { --header-h: 64px; }
-  .brand-logo { height: 32px; }
+  :root { --header-h: 54px; }
+  body { font-size: 13.5px; }
+
+  .site-header { padding: 0 16px; }
+  .brand-logo { height: 26px; }
   .header-status { display: none; }
-  .pill-link { padding: 9px 16px; }
+  .pill-link { min-height: 36px; padding: 7px 14px; font-size: 10px; letter-spacing: 1.1px; }
+
+  .intro-inner { padding: 20px 16px 22px; gap: 14px; }
+  .intro-title { font-size: 24px; line-height: 1.14; letter-spacing: -.6px; margin-bottom: 6px; }
+  .intro-sub { font-size: 12.5px; line-height: 1.45; }
+
+  .cap-menu-head { margin-bottom: 6px; }
+  .cap-menu-label { font-size: 9.5px; }
+  .cap-menu-hint { font-size: 10px; }
+  .menu-cap-trigger { min-height: 40px; padding: 8px 2px; gap: 10px; }
+  .menu-cap-title { font-size: 14.5px; }
+  .menu-cap-index { font-size: 10px; }
+  .menu-cap-plus { font-size: 15px; }
   .menu-cap-body-inner { padding-left: 0; }
-  .stepper { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
+  .menu-cap-body-inner p { font-size: 12px; margin-bottom: 8px; }
+  .menu-cap-pick { min-height: 36px; padding: 6px 12px; font-size: 10px; }
+
+  .mobile-jump-btn { min-height: 42px; font-size: 10.5px; letter-spacing: 1.3px; }
+  .intro-contact { gap: 4px 14px; }
+  .intro-contact a { font-size: 12px; }
+
+  .form-area { padding: 22px 16px 40px; }
+  .progress { margin-bottom: 22px; }
+  .stepper { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; margin-bottom: 8px; }
   .stepper-btn {
+    min-height: 38px;
     flex-direction: column;
     align-items: center;
     text-align: center;
     gap: 2px;
-    font-size: 9.5px;
-    letter-spacing: .8px;
-    padding: 6px 2px;
+    font-size: 9px;
+    letter-spacing: .6px;
+    padding: 4px 2px;
   }
-  .cap-check { padding: 14px 10px 14px 12px; gap: 10px; }
+  .stepper-btn span { font-size: 11px; }
+
+  .step-title { font-size: 22px; letter-spacing: -.6px; margin-bottom: 5px; }
+  .step-sub { font-size: 13px; margin-bottom: 20px; line-height: 1.45; }
+  .field { margin-bottom: 20px; }
+  .field-label { font-size: 10px; margin-bottom: 8px; }
+
+  .cap-list { gap: 8px; }
+  .cap-check { padding: 11px 8px 11px 11px; gap: 9px; }
+  .cap-box { width: 16px; height: 16px; margin-top: 2px; }
+  .cap-check input:checked + .cap-box::after { left: 4px; top: 1px; width: 5px; height: 8px; }
   .cap-index { display: none; }
-  .cap-title { font-size: 16px; }
-  .cap-desc { font-size: 13px; }
-  .cap-expand-btn { min-width: 44px; padding: 0 12px; }
+  .cap-title { font-size: 14.5px; }
+  .cap-desc { font-size: 12px; line-height: 1.4; }
+  .cap-expand-btn { min-width: 40px; padding: 0 10px; }
+  .cap-panel-inner { padding: 0 11px; }
+  .cap-card.is-open .cap-panel-inner { padding: 0 11px 12px; }
+
+  .sub-chips { gap: 6px; }
+  .sub-chip span { min-height: 34px; padding: 5px 11px; font-size: 11.5px; }
+
+  .quick-prompts { gap: 6px; margin-bottom: 8px; }
+  .prompt-btn { min-height: 34px; padding: 5px 11px; font-size: 11.5px; }
+
   input[type="text"],
   input[type="tel"],
   input[type="email"],
-  textarea { font-size: 16px; }
-  .field-row, .option-grid { grid-template-columns: 1fr; }
-  .review-item { grid-template-columns: 1fr auto; gap: 4px 12px; }
-  .review-key { grid-column: 1 / -1; }
-  .form-nav { flex-wrap: wrap; }
-  .form-nav .btn-solid { flex: 1; min-height: 48px; }
-  .form-nav .btn-ghost { min-height: 48px; }
+  textarea { min-height: 40px; padding: 9px 12px; font-size: 16px; }
+  textarea { min-height: 88px; }
+
+  .field-row, .option-grid { grid-template-columns: 1fr; gap: 8px; }
+  .option-card span { min-height: 48px; padding: 10px 12px; }
+  .option-card strong { font-size: 14px; }
+  .option-card small { font-size: 11.5px; }
+
+  .chips { gap: 7px; }
+  .chip span { min-height: 36px; padding: 7px 14px; font-size: 12.5px; }
+
+  .review-item { grid-template-columns: 1fr auto; gap: 4px 10px; padding: 11px 0; }
+  .review-key { grid-column: 1 / -1; font-size: 10px; }
+  .review-val { font-size: 13.5px; }
+  .review-edit { min-height: 32px; min-width: 36px; font-size: 10px; }
+
+  .status { margin-top: 16px; padding: 12px 14px; font-size: 13px; }
+  .form-nav { margin-top: 22px; padding-top: 18px; gap: 10px; flex-wrap: wrap; }
+  .btn { min-height: 42px; padding: 10px 16px; font-size: 10.5px; letter-spacing: 1.2px; }
+  .form-nav .btn-solid { flex: 1; min-height: 42px; }
+  .form-nav .btn-ghost { min-height: 42px; }
+
+  .success-title { font-size: 28px; }
   .success-actions .btn { flex: 1 1 100%; }
   .site-footer {
     flex-direction: column;
-    gap: 6px;
-    padding-bottom: max(28px, env(safe-area-inset-bottom));
+    gap: 5px;
+    padding: 18px 16px max(20px, env(safe-area-inset-bottom));
+    font-size: 10px;
   }
 }
 
