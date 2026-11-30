@@ -123,9 +123,8 @@ button:disabled { cursor: not-allowed; }
 .pill-link {
   display: inline-flex;
   align-items: center;
-  gap: 16px;
   min-height: 44px;
-  padding: 10px 20px;
+  padding: 10px 22px;
   border: 1px solid #8e897f;
   border-radius: 40px;
   font-size: 11px;
@@ -135,7 +134,6 @@ button:disabled { cursor: not-allowed; }
   transition: background .35s ease, color .35s ease, transform .3s var(--expo);
 }
 .pill-link:hover { background: var(--ink); color: var(--cream); transform: translateY(-2px); }
-.pill-arrow { font-size: 13px; }
 
 /* ---------- Layout ---------- */
 .layout {
@@ -1050,7 +1048,6 @@ input:focus, textarea:focus {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
     min-height: 46px;
     width: 100%;
     background: var(--on-dark);
@@ -1076,7 +1073,7 @@ input:focus, textarea:focus {
   :root { --header-h: 64px; }
   .brand { font-size: 22px; letter-spacing: 4px; }
   .header-status { display: none; }
-  .pill-link { padding: 9px 14px; gap: 10px; }
+  .pill-link { padding: 9px 16px; }
   .menu-cap-body-inner { padding-left: 0; }
   .stepper { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; }
   .stepper-btn {
