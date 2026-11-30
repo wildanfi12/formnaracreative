@@ -151,12 +151,13 @@ button:disabled { cursor: not-allowed; }
   top: var(--header-h);
   max-height: calc(100vh - var(--header-h));
   overflow-y: auto;
-  scrollbar-width: thin;
-  padding: 36px 9% 40px 11%;
+  scrollbar-width: none;
+  padding: 28px 9% 32px 11%;
   display: flex;
   flex-direction: column;
-  gap: 22px;
+  gap: 18px;
 }
+.intro-inner::-webkit-scrollbar { display: none; }
 
 .intro-title {
   font-family: var(--serif);

@@ -48,7 +48,15 @@ function normalizePhone(raw) {
   let p = clean(raw).replace(/[\s\-().]/g, '');
   if (p.startsWith('+')) p = p.slice(1);
   if (p.startsWith('0')) p = '62' + p.slice(1);
+  else if (p.startsWith('8') && p.length >= 9 && p.length <= 13) p = '62' + p;
   return p;
+}
+
+function purgeLegacyStorage() {
+  const legacyKeys = ['briefFormData', 'nara_last_brief', 'nara_brief_v5', 'nara_brief_v6'];
+  try {
+    legacyKeys.forEach((k) => localStorage.removeItem(k));
+  } catch (_) { /* storage diblokir: abaikan */ }
 }
 
 function getData() {
@@ -294,7 +302,7 @@ const RULES = {
     return {
       fullName: d.fullName.length >= 2 ? '' : 'Isi nama lengkap Anda.',
       whatsapp: !d.whatsapp ? 'Isi nomor WhatsApp aktif.' :
-        (/^62\d{8,13}$/.test(phone) ? '' : 'Format nomor belum sesuai. Contoh: 0812xxxxxxx atau +62812xxxxxxx.'),
+        (/^\d{9,15}$/.test(phone) ? '' : 'Format nomor belum sesuai. Contoh: 0812xxxxxxx atau +62812xxxxxxx.'),
       email: !d.email ? 'Isi alamat email Anda.' :
         (/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.email) ? '' : 'Format email belum sesuai. Contoh: nama@email.com.')
     };
@@ -573,7 +581,7 @@ async function handleSubmit(e) {
     } else if (err.message && err.message !== 'SERVER_UNAVAILABLE' && !/failed to fetch|networkerror|load failed/i.test(err.message)) {
       msg = err.message;
     } else {
-      msg = 'Pengiriman brief sementara terkendala. Silakan coba kirim ulang sebentar lagi, atau langsung kirim lewat WhatsApp atau email di bawah.';
+      msg = 'Pengiriman brief sementara terkendala.';
     }
     showError(msg, d);
   } finally {
@@ -772,6 +780,7 @@ form.addEventListener('input', (e) => {
 document.getElementById('year').textContent = new Date().getFullYear();
 statusBox.setAttribute('tabindex', '-1');
 
+purgeLegacyStorage();
 loadDraft();
 if (currentStep === 1) {
   syncAllCapCards(false);
