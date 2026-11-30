@@ -9,7 +9,7 @@
 const CONFIG = {
   // Tempel URL Web App Apps Script (berakhiran /exec) di sini.
   // Tidak ada kredensial di frontend; URL ini hanya endpoint publik.
-  APPS_SCRIPT_URL: 'YOUR_APPS_SCRIPT_WEB_APP_URL',
+  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbz-EI0VhRqEgZtlUEL2sihbVedKwJFUNBs0_9W2xNgwcfWRXB3Wr0M1ulBwh2LWBeGpaQ/exec',
   WHATSAPP: '62881024723048',
   EMAIL: 'naracreativestudio.id@gmail.com',
   STORAGE_KEY: 'nara_brief_v7',
@@ -531,7 +531,15 @@ async function handleSubmit(e) {
     whatsapp: normalizePhone(d.whatsapp),
     email: d.email,
     source: location.hostname || 'local',
-    company_site: d.company_site
+    company_site: d.company_site,
+    // Alias untuk kompatibilitas dengan versi Apps Script yang sudah terpasang
+    status: 'Baru',
+    serviceCategory: d.services.join(', '),
+    serviceSubcategories: d.deliverables.join(', '),
+    projectGoal: d.projectSummary,
+    websiteSocial: d.brandLink,
+    projectStart: d.timeline,
+    contactConsent: true
   };
 
   setLoading(true);
@@ -553,16 +561,20 @@ async function handleSubmit(e) {
     try { result = await res.json(); } catch (_) { /* bukan JSON */ }
 
     if (!res.ok || !result || result.success !== true) {
-      const msg = (result && result.message) ? result.message : `Server tidak memberikan konfirmasi (HTTP ${res.status}).`;
-      throw new Error(msg);
+      throw new Error((result && result.message) ? result.message : 'SERVER_UNAVAILABLE');
     }
 
     clearDraft();
     showSuccess(d, result.briefId || briefId);
   } catch (err) {
-    const msg = err.name === 'AbortError'
-      ? 'Koneksi terlalu lama. Brief belum terkirim.'
-      : `Brief belum terkirim. ${err.message || 'Periksa koneksi internet Anda.'}`;
+    let msg;
+    if (err.name === 'AbortError') {
+      msg = 'Koneksi terlalu lama. Brief belum terkirim.';
+    } else if (err.message && err.message !== 'SERVER_UNAVAILABLE' && !/failed to fetch|networkerror|load failed/i.test(err.message)) {
+      msg = err.message;
+    } else {
+      msg = 'Pengiriman brief sementara terkendala. Silakan coba kirim ulang sebentar lagi, atau langsung kirim lewat WhatsApp atau email di bawah.';
+    }
     showError(msg, d);
   } finally {
     clearTimeout(timer);
