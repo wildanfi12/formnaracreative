@@ -107,23 +107,6 @@ button:disabled { cursor: not-allowed; }
   gap: 24px;
 }
 
-.header-status {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 11px;
-  letter-spacing: 1.3px;
-  text-transform: uppercase;
-  color: var(--muted);
-}
-
-.status-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
-}
-
 .pill-link {
   display: inline-flex;
   align-items: center;
@@ -211,11 +194,6 @@ button:disabled { cursor: not-allowed; }
   letter-spacing: 1.6px;
   text-transform: uppercase;
   color: #c9a77f;
-}
-
-.cap-menu-hint {
-  font-size: 11px;
-  color: rgba(245, 241, 233, .6);
 }
 
 .cap-menu-list {
@@ -1065,7 +1043,6 @@ input:focus, textarea:focus {
 
   .site-header { padding: 0 16px; }
   .brand-logo { height: 26px; }
-  .header-status { display: none; }
   .pill-link { min-height: 36px; padding: 7px 14px; font-size: 10px; letter-spacing: 1.1px; }
 
   .intro-inner { padding: 20px 16px 22px; gap: 14px; }
@@ -1074,7 +1051,6 @@ input:focus, textarea:focus {
 
   .cap-menu-head { margin-bottom: 6px; }
   .cap-menu-label { font-size: 9.5px; }
-  .cap-menu-hint { font-size: 10px; }
   .menu-cap-trigger { min-height: 40px; padding: 8px 2px; gap: 10px; }
   .menu-cap-title { font-size: 14.5px; }
   .menu-cap-index { font-size: 10px; }
