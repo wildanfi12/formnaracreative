@@ -9,7 +9,7 @@
 const CONFIG = {
   // Tempel URL Web App Apps Script (berakhiran /exec) di sini.
   // Tidak ada kredensial di frontend; URL ini hanya endpoint publik.
-  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbz-EI0VhRqEgZtlUEL2sihbVedKwJFUNBs0_9W2xNgwcfWRXB3Wr0M1ulBwh2LWBeGpaQ/exec',
+  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbyetbe74pEfZTwRMVIdg_MGMyWkyCOaj4hk9ZjAqck_rDYa3iLl20xxHjWAp44f7N4fQg/exec',
   WHATSAPP: '62881024723048',
   EMAIL: 'naracreativestudio.id@gmail.com',
   STORAGE_KEY: 'nara_brief_v7',
