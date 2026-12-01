@@ -14,7 +14,7 @@ const CONFIG = {
   WHATSAPP: '62881024723048',
   EMAIL: 'naracreativestudio.id@gmail.com',
   STORAGE_KEY: 'nara_brief_v7',
-  LANG_KEY: 'nara_lang',
+  LANG_KEY: 'nara_lang_v2',
   TIMEOUT_MS: 20000
 };
 
@@ -267,7 +267,7 @@ const I18N = {
     deliv11: 'Portfolio Website',
     deliv12: 'Company Profile Website',
     deliv13: 'Product / Promo Landing Page',
-    deliv14: 'Catalog / SME Website',
+    deliv14: 'Catalog / Small Business Website',
     deliv15: 'Domain Setup & Live Launch',
     deliv16: 'Product & Lifestyle Photography',
     deliv17: 'AI Product Photography',
@@ -409,7 +409,7 @@ const VALUE_EN = {
   'Website Portfolio': 'Portfolio Website',
   'Website Perusahaan (Company Profile)': 'Company Profile Website',
   'Landing Page Produk / Promo': 'Product / Promo Landing Page',
-  'Website Katalog / UMKM': 'Catalog / SME Website',
+  'Website Katalog / UMKM': 'Catalog / Small Business Website',
   'Setup Domain & Publish Online': 'Domain Setup & Live Launch',
   'Foto Produk & Lifestyle': 'Product & Lifestyle Photography',
   'AI Product Photography': 'AI Product Photography',
@@ -442,7 +442,7 @@ const capCards = Array.from(document.querySelectorAll('.cap-card'));
 const menuItems = Array.from(document.querySelectorAll('.menu-cap-item'));
 const langButtons = Array.from(document.querySelectorAll('.lang-btn'));
 
-let currentLang = 'id';
+let currentLang = 'en';
 let currentStep = 1;
 let isSubmitting = false;
 let lastSuccessState = null;
@@ -450,7 +450,7 @@ let lastErrorKeyOrMsg = null;
 
 /* ---------- Helpers & i18n ---------- */
 
-const t = () => I18N[currentLang] || I18N.id;
+const t = () => I18N[currentLang] || I18N.en;
 
 const displayValue = (val) => (currentLang === 'en' && VALUE_EN[val] ? VALUE_EN[val] : val);
 
@@ -468,7 +468,7 @@ function normalizePhone(raw) {
 }
 
 function purgeLegacyStorage() {
-  const legacyKeys = ['briefFormData', 'nara_last_brief', 'nara_brief_v5', 'nara_brief_v6'];
+  const legacyKeys = ['briefFormData', 'nara_last_brief', 'nara_brief_v5', 'nara_brief_v6', 'nara_lang'];
   try {
     legacyKeys.forEach((k) => localStorage.removeItem(k));
   } catch (_) { /* storage diblokir: abaikan */ }
@@ -482,7 +482,7 @@ function detectInitialLanguage() {
     const saved = localStorage.getItem(CONFIG.LANG_KEY);
     if (saved === 'id' || saved === 'en') return saved;
   } catch (_) { /* abaikan */ }
-  return 'id';
+  return 'en';
 }
 
 function applyLanguage(lang, persist = true) {
@@ -1125,7 +1125,12 @@ async function handleSubmit(e) {
     if (err.name === 'AbortError') {
       key = 'errTimeout';
       msg = activeDict.errTimeout;
-    } else if (err.message && err.message !== 'SERVER_UNAVAILABLE' && !/failed to fetch|networkerror|load failed/i.test(err.message)) {
+    } else if (
+      currentLang === 'id' &&
+      err.message &&
+      err.message !== 'SERVER_UNAVAILABLE' &&
+      !/failed to fetch|networkerror|load failed/i.test(err.message)
+    ) {
       msg = err.message;
     } else {
       key = 'errGeneric';
