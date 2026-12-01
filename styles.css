@@ -104,8 +104,39 @@ button:disabled { cursor: not-allowed; }
 .header-nav {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 12px;
 }
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 3px;
+  border: 1px solid #8e897f;
+  border-radius: 40px;
+  background: transparent;
+}
+
+.lang-btn {
+  min-height: 36px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 40px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  line-height: 1;
+  transition: background .25s ease, color .25s ease;
+}
+.lang-btn:hover { color: var(--ink); }
+.lang-btn.is-active {
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.stepper-label { font-style: normal; }
 
 .pill-link {
   display: inline-flex;
@@ -1042,9 +1073,12 @@ input:focus, textarea:focus {
   :root { --header-h: 54px; }
   body { font-size: 13.5px; }
 
-  .site-header { padding: 0 16px; }
+  .site-header { padding: 0 16px; gap: 10px; }
   .brand-logo { height: 26px; }
-  .pill-link { min-height: 36px; padding: 7px 14px; font-size: 10px; letter-spacing: 1.1px; }
+  .header-nav { gap: 8px; }
+  .lang-switch { min-height: 36px; padding: 2px; }
+  .lang-btn { min-height: 30px; padding: 0 9px; font-size: 9.5px; letter-spacing: 1px; }
+  .pill-link { min-height: 36px; padding: 7px 12px; font-size: 9.5px; letter-spacing: 1px; white-space: nowrap; }
 
   .intro-inner { padding: 20px 16px 22px; gap: 14px; }
   .intro-title { font-size: 24px; line-height: 1.14; letter-spacing: -.6px; margin-bottom: 6px; }

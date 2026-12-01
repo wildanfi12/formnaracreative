@@ -18,17 +18,21 @@
   <link rel="icon" type="image/png" href="assets/nara-logo-dark.png">
   <link rel="apple-touch-icon" href="assets/nara-logo-dark.png">
   <link rel="preload" as="image" href="assets/nara-logo-white-bg.png">
-  <link rel="stylesheet" href="styles.css?v=8.0">
+  <link rel="stylesheet" href="styles.css?v=9.0">
 </head>
 <body>
-  <a href="#brief" class="skip-link">Lewati ke form</a>
+  <a href="#brief" class="skip-link" data-i18n="skipLink">Lewati ke form</a>
 
   <header class="site-header">
-    <a href="https://naracreative.site/" class="brand" aria-label="NARA Creative, kembali ke portfolio">
+    <a href="https://naracreative.site/" class="brand" aria-label="NARA Creative, kembali ke portfolio" data-i18n-aria="brandAria">
       <img src="assets/nara-logo-white-bg.png" alt="NARA Creative" class="brand-logo" width="95" height="38" fetchpriority="high" decoding="async">
     </a>
-    <nav class="header-nav" aria-label="Navigasi utama">
-      <a href="https://naracreative.site/" class="pill-link">Lihat Portfolio</a>
+    <nav class="header-nav" aria-label="Navigasi utama" data-i18n-aria="navAria">
+      <div class="lang-switch" role="group" aria-label="Pilih bahasa" data-i18n-aria="langAria">
+        <button type="button" class="lang-btn is-active" data-lang="id" aria-pressed="true">ID</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a href="https://naracreative.site/" class="pill-link" data-i18n="portfolioLink">Lihat Portfolio</a>
     </nav>
   </header>
 
@@ -37,29 +41,29 @@
     <aside class="intro" aria-labelledby="introTitle">
       <div class="intro-inner">
         <div class="intro-top">
-          <h1 id="introTitle" class="intro-title">Ceritakan proyek Anda. <em>Kami susun eksekusinya.</em></h1>
-          <p class="intro-sub">
+          <h1 id="introTitle" class="intro-title" data-i18n-html="introTitle">Ceritakan proyek Anda. <em>Kami susun eksekusinya.</em></h1>
+          <p class="intro-sub" data-i18n="introSub">
             Klik layanan kami di bawah untuk melihat cakupan kerja dan masukkan langsung ke brief Anda.
           </p>
         </div>
 
         <!-- Menu Interaktif: Apa yang Bisa Kami Kerjakan -->
-        <div class="cap-menu" aria-label="Apa yang Bisa Kami Kerjakan">
+        <div class="cap-menu" aria-label="Apa yang Bisa Kami Kerjakan" data-i18n-aria="capMenuLabel">
           <div class="cap-menu-head">
-            <span class="cap-menu-label">Apa yang Bisa Kami Kerjakan</span>
+            <span class="cap-menu-label" data-i18n="capMenuLabel">Apa yang Bisa Kami Kerjakan</span>
           </div>
 
           <ul class="cap-menu-list">
             <li class="menu-cap-item" data-menu-cap="video-editing">
               <button type="button" class="menu-cap-trigger" aria-expanded="false" aria-controls="menu-cap-body-1">
                 <span class="menu-cap-index">01</span>
-                <span class="menu-cap-title">Editing Video &amp; Motion</span>
-                <span class="menu-cap-picked" hidden>Terpilih</span>
+                <span class="menu-cap-title" data-i18n="cap1Title">Editing Video &amp; Motion</span>
+                <span class="menu-cap-picked" data-i18n="pickedBadge" hidden>Terpilih</span>
                 <span class="menu-cap-plus" aria-hidden="true">+</span>
               </button>
               <div class="menu-cap-body" id="menu-cap-body-1">
                 <div class="menu-cap-body-inner">
-                  <p>Video komersial, Reels &amp; TikTok, AI UGC video, motion graphics, hingga post-production.</p>
+                  <p data-i18n="cap1Desc">Video komersial, Reels &amp; TikTok, AI UGC video, motion graphics, hingga post-production.</p>
                   <button type="button" class="menu-cap-pick" data-pick-cap="video-editing">+ Masukkan ke Brief</button>
                 </div>
               </div>
@@ -68,13 +72,13 @@
             <li class="menu-cap-item" data-menu-cap="graphic-branding">
               <button type="button" class="menu-cap-trigger" aria-expanded="false" aria-controls="menu-cap-body-2">
                 <span class="menu-cap-index">02</span>
-                <span class="menu-cap-title">Desain Grafis &amp; Branding</span>
-                <span class="menu-cap-picked" hidden>Terpilih</span>
+                <span class="menu-cap-title" data-i18n="cap2Title">Desain Grafis &amp; Branding</span>
+                <span class="menu-cap-picked" data-i18n="pickedBadge" hidden>Terpilih</span>
                 <span class="menu-cap-plus" aria-hidden="true">+</span>
               </button>
               <div class="menu-cap-body" id="menu-cap-body-2">
                 <div class="menu-cap-body-inner">
-                  <p>Desain grafis promosi, feed media sosial, logo, brand identity, panduan brand, dan kemasan.</p>
+                  <p data-i18n="cap2Desc">Desain grafis promosi, feed media sosial, logo, brand identity, panduan brand, dan kemasan.</p>
                   <button type="button" class="menu-cap-pick" data-pick-cap="graphic-branding">+ Masukkan ke Brief</button>
                 </div>
               </div>
@@ -83,13 +87,13 @@
             <li class="menu-cap-item" data-menu-cap="web-building">
               <button type="button" class="menu-cap-trigger" aria-expanded="false" aria-controls="menu-cap-body-3">
                 <span class="menu-cap-index">03</span>
-                <span class="menu-cap-title">Building Website</span>
-                <span class="menu-cap-picked" hidden>Terpilih</span>
+                <span class="menu-cap-title" data-i18n="cap3Title">Building Website</span>
+                <span class="menu-cap-picked" data-i18n="pickedBadge" hidden>Terpilih</span>
                 <span class="menu-cap-plus" aria-hidden="true">+</span>
               </button>
               <div class="menu-cap-body" id="menu-cap-body-3">
                 <div class="menu-cap-body-inner">
-                  <p>Pembuatan website portfolio, website perusahaan (company profile), landing page, katalog online, hingga siap publish dengan domain sendiri.</p>
+                  <p data-i18n="cap3MenuDesc">Pembuatan website portfolio, website perusahaan (company profile), landing page, katalog online, hingga siap publish dengan domain sendiri.</p>
                   <button type="button" class="menu-cap-pick" data-pick-cap="web-building">+ Masukkan ke Brief</button>
                 </div>
               </div>
@@ -98,13 +102,13 @@
             <li class="menu-cap-item" data-menu-cap="photo-ai">
               <button type="button" class="menu-cap-trigger" aria-expanded="false" aria-controls="menu-cap-body-4">
                 <span class="menu-cap-index">04</span>
-                <span class="menu-cap-title">Foto Produk &amp; AI Visual</span>
-                <span class="menu-cap-picked" hidden>Terpilih</span>
+                <span class="menu-cap-title" data-i18n="cap4Title">Foto Produk &amp; AI Visual</span>
+                <span class="menu-cap-picked" data-i18n="pickedBadge" hidden>Terpilih</span>
                 <span class="menu-cap-plus" aria-hidden="true">+</span>
               </button>
               <div class="menu-cap-body" id="menu-cap-body-4">
                 <div class="menu-cap-body-inner">
-                  <p>Foto produk HD, lifestyle, AI product photography, dan aset visual kampanye.</p>
+                  <p data-i18n="cap4Desc">Foto produk HD, lifestyle, AI product photography, dan aset visual kampanye.</p>
                   <button type="button" class="menu-cap-pick" data-pick-cap="photo-ai">+ Masukkan ke Brief</button>
                 </div>
               </div>
@@ -113,13 +117,13 @@
             <li class="menu-cap-item" data-menu-cap="digital-marketing">
               <button type="button" class="menu-cap-trigger" aria-expanded="false" aria-controls="menu-cap-body-5">
                 <span class="menu-cap-index">05</span>
-                <span class="menu-cap-title">Konten &amp; Digital Marketing</span>
-                <span class="menu-cap-picked" hidden>Terpilih</span>
+                <span class="menu-cap-title" data-i18n="cap5Title">Konten &amp; Digital Marketing</span>
+                <span class="menu-cap-picked" data-i18n="pickedBadge" hidden>Terpilih</span>
                 <span class="menu-cap-plus" aria-hidden="true">+</span>
               </button>
               <div class="menu-cap-body" id="menu-cap-body-5">
                 <div class="menu-cap-body-inner">
-                  <p>Strategi konten bulanan, social media management, copywriting, serta Meta &amp; TikTok Ads.</p>
+                  <p data-i18n="cap5Desc">Strategi konten bulanan, social media management, copywriting, serta Meta &amp; TikTok Ads.</p>
                   <button type="button" class="menu-cap-pick" data-pick-cap="digital-marketing">+ Masukkan ke Brief</button>
                 </div>
               </div>
@@ -127,29 +131,29 @@
           </ul>
         </div>
 
-        <a href="#brief" class="mobile-jump-btn">Mulai Isi Brief</a>
+        <a href="#brief" class="mobile-jump-btn" data-i18n="mobileJump">Mulai Isi Brief</a>
 
         <!-- Compact Live Brief Summary Strip -->
-        <div class="dossier-mini" aria-live="polite" aria-label="Ringkasan brief langsung">
+        <div class="dossier-mini" aria-live="polite" aria-label="Ringkasan brief langsung" data-i18n-aria="dossierAria">
           <div class="dossier-mini-head">
-            <span class="dossier-mini-tag">Ringkasan Brief</span>
+            <span class="dossier-mini-tag" data-i18n="dossierTag">Ringkasan Brief</span>
             <span class="dossier-mini-step" id="dossierStep">01 / 03</span>
           </div>
           <div class="dossier-mini-grid">
             <div class="dossier-mini-cell">
-              <span class="dossier-mini-label">Brand</span>
+              <span class="dossier-mini-label" data-i18n="dossierBrand">Brand</span>
               <span class="dossier-mini-val is-placeholder" id="liveBrand">Belum diisi</span>
             </div>
             <div class="dossier-mini-cell">
-              <span class="dossier-mini-label">Layanan</span>
+              <span class="dossier-mini-label" data-i18n="dossierServices">Layanan</span>
               <span class="dossier-mini-val is-placeholder" id="liveCount">Belum dipilih</span>
             </div>
             <div class="dossier-mini-cell">
-              <span class="dossier-mini-label">Anggaran</span>
+              <span class="dossier-mini-label" data-i18n="dossierBudget">Anggaran</span>
               <span class="dossier-mini-val is-placeholder" id="liveBudget">Belum dipilih</span>
             </div>
             <div class="dossier-mini-cell">
-              <span class="dossier-mini-label">Mulai</span>
+              <span class="dossier-mini-label" data-i18n="dossierTimeline">Mulai</span>
               <span class="dossier-mini-val is-placeholder" id="liveTimeline">Belum dipilih</span>
             </div>
           </div>
@@ -159,7 +163,7 @@
         </div>
 
         <div class="intro-contact">
-          <p class="intro-contact-title">Diskusi langsung dengan tim NARA</p>
+          <p class="intro-contact-title" data-i18n="contactTitle">Diskusi langsung dengan tim NARA</p>
           <a href="https://wa.me/62881024723048" target="_blank" rel="noopener noreferrer">WhatsApp · +62 881-0247-23048</a>
           <a href="mailto:naracreativestudio.id@gmail.com">naracreativestudio.id@gmail.com</a>
           <a href="https://instagram.com/naracreativestudio" target="_blank" rel="noopener noreferrer">Instagram · @naracreativestudio</a>
@@ -168,23 +172,23 @@
     </aside>
 
     <!-- Panel kanan: Form Interaktif -->
-    <section class="form-area" id="brief" aria-label="Form brief proyek">
+    <section class="form-area" id="brief" aria-label="Form brief proyek" data-i18n-aria="formAria">
       <div class="form-shell">
 
         <!-- Stepper interaktif -->
         <div class="progress" id="progress">
-          <ol class="stepper" aria-label="Tahapan pengisian brief">
+          <ol class="stepper" aria-label="Tahapan pengisian brief" data-i18n-aria="stepperAria">
             <li class="stepper-item is-current" data-stepper="1">
-              <button type="button" class="stepper-btn" data-goto="1"><span>01</span> Layanan</button>
+              <button type="button" class="stepper-btn" data-goto="1"><span>01</span> <em class="stepper-label" data-i18n="step1Nav">Layanan</em></button>
             </li>
             <li class="stepper-item" data-stepper="2">
-              <button type="button" class="stepper-btn" data-goto="2"><span>02</span> Rencana</button>
+              <button type="button" class="stepper-btn" data-goto="2"><span>02</span> <em class="stepper-label" data-i18n="step2Nav">Rencana</em></button>
             </li>
             <li class="stepper-item" data-stepper="3">
-              <button type="button" class="stepper-btn" data-goto="3"><span>03</span> Kontak</button>
+              <button type="button" class="stepper-btn" data-goto="3"><span>03</span> <em class="stepper-label" data-i18n="step3Nav">Kontak</em></button>
             </li>
             <li class="stepper-item" data-stepper="4">
-              <button type="button" class="stepper-btn" data-goto="4"><span>04</span> Rekap</button>
+              <button type="button" class="stepper-btn" data-goto="4"><span>04</span> <em class="stepper-label" data-i18n="step4Nav">Rekap</em></button>
             </li>
           </ol>
           <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
@@ -199,11 +203,11 @@
 
           <!-- STEP 1: Layanan & Kebutuhan -->
           <fieldset class="step is-active" data-step="1">
-            <legend class="step-title">Apa yang bisa kami bantu wujudkan?</legend>
-            <p class="step-sub">Pilih satu atau beberapa layanan di bawah, lalu centang detail output spesifik bila diperlukan.</p>
+            <legend class="step-title" data-i18n="step1Title">Apa yang bisa kami bantu wujudkan?</legend>
+            <p class="step-sub" data-i18n="step1Sub">Pilih satu atau beberapa layanan di bawah, lalu centang detail output spesifik bila diperlukan.</p>
 
             <div class="field">
-              <span class="field-label" id="servicesLabel">Pilih Layanan &amp; Detail Output <b aria-hidden="true">*</b></span>
+              <span class="field-label" id="servicesLabel"><span data-i18n="servicesLabel">Pilih Layanan &amp; Detail Output</span> <b aria-hidden="true">*</b></span>
               <div class="cap-list" role="group" aria-labelledby="servicesLabel" aria-describedby="err-services">
 
                 <!-- 01 -->
@@ -214,24 +218,24 @@
                       <span class="cap-box" aria-hidden="true"></span>
                       <span class="cap-index">01</span>
                       <span class="cap-copy">
-                        <strong class="cap-title">Editing Video &amp; Motion</strong>
-                        <span class="cap-desc">Video komersial, Reels &amp; TikTok, AI UGC video, motion graphics, hingga post-production.</span>
+                        <strong class="cap-title" data-i18n="cap1Title">Editing Video &amp; Motion</strong>
+                        <span class="cap-desc" data-i18n="cap1Desc">Video komersial, Reels &amp; TikTok, AI UGC video, motion graphics, hingga post-production.</span>
                       </span>
                     </label>
-                    <button type="button" class="cap-expand-btn" aria-expanded="false" aria-controls="cap-panel-1" aria-label="Lihat detail output Editing Video dan Motion">
+                    <button type="button" class="cap-expand-btn" aria-expanded="false" aria-controls="cap-panel-1" aria-label="Lihat detail output Editing Video dan Motion" data-i18n-aria="cap1ExpandAria">
                       <span class="cap-count" data-count-for="video-editing"></span>
                       <span class="cap-plus" aria-hidden="true">+</span>
                     </button>
                   </div>
                   <div class="cap-panel" id="cap-panel-1">
                     <div class="cap-panel-inner">
-                      <p class="cap-what">Output spesifik (opsional):</p>
+                      <p class="cap-what" data-i18n="capWhat">Output spesifik (opsional):</p>
                       <div class="sub-chips">
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="video-editing" value="Editing Video Reels & TikTok"><span>Editing Video Reels &amp; TikTok</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="video-editing" value="Video Komersial & Campaign"><span>Video Komersial &amp; Campaign</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="video-editing" value="AI UGC Videos"><span>AI UGC Videos</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="video-editing" value="Motion Graphics & Bumper"><span>Motion Graphics &amp; Bumper</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="video-editing" value="Color Grading & Post-Production"><span>Color Grading &amp; Post-Production</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="video-editing" value="Editing Video Reels & TikTok"><span data-i18n="deliv1">Editing Video Reels &amp; TikTok</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="video-editing" value="Video Komersial & Campaign"><span data-i18n="deliv2">Video Komersial &amp; Campaign</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="video-editing" value="AI UGC Videos"><span data-i18n="deliv3">AI UGC Videos</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="video-editing" value="Motion Graphics & Bumper"><span data-i18n="deliv4">Motion Graphics &amp; Bumper</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="video-editing" value="Color Grading & Post-Production"><span data-i18n="deliv5">Color Grading &amp; Post-Production</span></label>
                       </div>
                     </div>
                   </div>
@@ -245,24 +249,24 @@
                       <span class="cap-box" aria-hidden="true"></span>
                       <span class="cap-index">02</span>
                       <span class="cap-copy">
-                        <strong class="cap-title">Desain Grafis &amp; Branding</strong>
-                        <span class="cap-desc">Desain grafis promosi, feed media sosial, logo, brand identity, panduan brand, dan kemasan.</span>
+                        <strong class="cap-title" data-i18n="cap2Title">Desain Grafis &amp; Branding</strong>
+                        <span class="cap-desc" data-i18n="cap2Desc">Desain grafis promosi, feed media sosial, logo, brand identity, panduan brand, dan kemasan.</span>
                       </span>
                     </label>
-                    <button type="button" class="cap-expand-btn" aria-expanded="false" aria-controls="cap-panel-2" aria-label="Lihat detail output Desain Grafis dan Branding">
+                    <button type="button" class="cap-expand-btn" aria-expanded="false" aria-controls="cap-panel-2" aria-label="Lihat detail output Desain Grafis dan Branding" data-i18n-aria="cap2ExpandAria">
                       <span class="cap-count" data-count-for="graphic-branding"></span>
                       <span class="cap-plus" aria-hidden="true">+</span>
                     </button>
                   </div>
                   <div class="cap-panel" id="cap-panel-2">
                     <div class="cap-panel-inner">
-                      <p class="cap-what">Output spesifik (opsional):</p>
+                      <p class="cap-what" data-i18n="capWhat">Output spesifik (opsional):</p>
                       <div class="sub-chips">
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="graphic-branding" value="Desain Grafis & Feed Sosmed"><span>Desain Grafis &amp; Feed Sosmed</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="graphic-branding" value="Logo & Brand Identity"><span>Logo &amp; Brand Identity</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="graphic-branding" value="Brand Guidelines"><span>Brand Guidelines</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="graphic-branding" value="Desain Kemasan & Katalog"><span>Desain Kemasan &amp; Katalog</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="graphic-branding" value="Brand Strategy & Storytelling"><span>Brand Strategy &amp; Storytelling</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="graphic-branding" value="Desain Grafis & Feed Sosmed"><span data-i18n="deliv6">Desain Grafis &amp; Feed Sosmed</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="graphic-branding" value="Logo & Brand Identity"><span data-i18n="deliv7">Logo &amp; Brand Identity</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="graphic-branding" value="Brand Guidelines"><span data-i18n="deliv8">Brand Guidelines</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="graphic-branding" value="Desain Kemasan & Katalog"><span data-i18n="deliv9">Desain Kemasan &amp; Katalog</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="graphic-branding" value="Brand Strategy & Storytelling"><span data-i18n="deliv10">Brand Strategy &amp; Storytelling</span></label>
                       </div>
                     </div>
                   </div>
@@ -276,24 +280,24 @@
                       <span class="cap-box" aria-hidden="true"></span>
                       <span class="cap-index">03</span>
                       <span class="cap-copy">
-                        <strong class="cap-title">Building Website</strong>
-                        <span class="cap-desc">Website portfolio, website perusahaan (company profile), landing page, katalog online, hingga siap publish.</span>
+                        <strong class="cap-title" data-i18n="cap3Title">Building Website</strong>
+                        <span class="cap-desc" data-i18n="cap3CardDesc">Website portfolio, website perusahaan (company profile), landing page, katalog online, hingga siap publish.</span>
                       </span>
                     </label>
-                    <button type="button" class="cap-expand-btn" aria-expanded="false" aria-controls="cap-panel-3" aria-label="Lihat detail output Building Website">
+                    <button type="button" class="cap-expand-btn" aria-expanded="false" aria-controls="cap-panel-3" aria-label="Lihat detail output Building Website" data-i18n-aria="cap3ExpandAria">
                       <span class="cap-count" data-count-for="web-building"></span>
                       <span class="cap-plus" aria-hidden="true">+</span>
                     </button>
                   </div>
                   <div class="cap-panel" id="cap-panel-3">
                     <div class="cap-panel-inner">
-                      <p class="cap-what">Output spesifik (opsional):</p>
+                      <p class="cap-what" data-i18n="capWhat">Output spesifik (opsional):</p>
                       <div class="sub-chips">
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="web-building" value="Website Portfolio"><span>Website Portfolio</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="web-building" value="Website Perusahaan (Company Profile)"><span>Website Perusahaan (Company Profile)</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="web-building" value="Landing Page Produk / Promo"><span>Landing Page Produk / Promo</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="web-building" value="Website Katalog / UMKM"><span>Website Katalog / UMKM</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="web-building" value="Setup Domain & Publish Online"><span>Setup Domain &amp; Publish Online</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="web-building" value="Website Portfolio"><span data-i18n="deliv11">Website Portfolio</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="web-building" value="Website Perusahaan (Company Profile)"><span data-i18n="deliv12">Website Perusahaan (Company Profile)</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="web-building" value="Landing Page Produk / Promo"><span data-i18n="deliv13">Landing Page Produk / Promo</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="web-building" value="Website Katalog / UMKM"><span data-i18n="deliv14">Website Katalog / UMKM</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="web-building" value="Setup Domain & Publish Online"><span data-i18n="deliv15">Setup Domain &amp; Publish Online</span></label>
                       </div>
                     </div>
                   </div>
@@ -307,23 +311,23 @@
                       <span class="cap-box" aria-hidden="true"></span>
                       <span class="cap-index">04</span>
                       <span class="cap-copy">
-                        <strong class="cap-title">Foto Produk &amp; AI Visual</strong>
-                        <span class="cap-desc">Foto produk HD, lifestyle, AI product photography, dan aset visual kampanye.</span>
+                        <strong class="cap-title" data-i18n="cap4Title">Foto Produk &amp; AI Visual</strong>
+                        <span class="cap-desc" data-i18n="cap4Desc">Foto produk HD, lifestyle, AI product photography, dan aset visual kampanye.</span>
                       </span>
                     </label>
-                    <button type="button" class="cap-expand-btn" aria-expanded="false" aria-controls="cap-panel-4" aria-label="Lihat detail output Foto Produk dan AI Visual">
+                    <button type="button" class="cap-expand-btn" aria-expanded="false" aria-controls="cap-panel-4" aria-label="Lihat detail output Foto Produk dan AI Visual" data-i18n-aria="cap4ExpandAria">
                       <span class="cap-count" data-count-for="photo-ai"></span>
                       <span class="cap-plus" aria-hidden="true">+</span>
                     </button>
                   </div>
                   <div class="cap-panel" id="cap-panel-4">
                     <div class="cap-panel-inner">
-                      <p class="cap-what">Output spesifik (opsional):</p>
+                      <p class="cap-what" data-i18n="capWhat">Output spesifik (opsional):</p>
                       <div class="sub-chips">
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="photo-ai" value="Foto Produk & Lifestyle"><span>Foto Produk &amp; Lifestyle</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="photo-ai" value="AI Product Photography"><span>AI Product Photography</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="photo-ai" value="Visual Katalog E-Commerce"><span>Visual Katalog E-Commerce</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="photo-ai" value="Generative Visuals & Aset Kampanye"><span>Generative Visuals &amp; Aset Kampanye</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="photo-ai" value="Foto Produk & Lifestyle"><span data-i18n="deliv16">Foto Produk &amp; Lifestyle</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="photo-ai" value="AI Product Photography"><span data-i18n="deliv17">AI Product Photography</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="photo-ai" value="Visual Katalog E-Commerce"><span data-i18n="deliv18">Visual Katalog E-Commerce</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="photo-ai" value="Generative Visuals & Aset Kampanye"><span data-i18n="deliv19">Generative Visuals &amp; Aset Kampanye</span></label>
                       </div>
                     </div>
                   </div>
@@ -337,23 +341,23 @@
                       <span class="cap-box" aria-hidden="true"></span>
                       <span class="cap-index">05</span>
                       <span class="cap-copy">
-                        <strong class="cap-title">Konten &amp; Digital Marketing</strong>
-                        <span class="cap-desc">Strategi konten bulanan, social media management, copywriting, serta Meta &amp; TikTok Ads.</span>
+                        <strong class="cap-title" data-i18n="cap5Title">Konten &amp; Digital Marketing</strong>
+                        <span class="cap-desc" data-i18n="cap5Desc">Strategi konten bulanan, social media management, copywriting, serta Meta &amp; TikTok Ads.</span>
                       </span>
                     </label>
-                    <button type="button" class="cap-expand-btn" aria-expanded="false" aria-controls="cap-panel-5" aria-label="Lihat detail output Konten dan Digital Marketing">
+                    <button type="button" class="cap-expand-btn" aria-expanded="false" aria-controls="cap-panel-5" aria-label="Lihat detail output Konten dan Digital Marketing" data-i18n-aria="cap5ExpandAria">
                       <span class="cap-count" data-count-for="digital-marketing"></span>
                       <span class="cap-plus" aria-hidden="true">+</span>
                     </button>
                   </div>
                   <div class="cap-panel" id="cap-panel-5">
                     <div class="cap-panel-inner">
-                      <p class="cap-what">Output spesifik (opsional):</p>
+                      <p class="cap-what" data-i18n="capWhat">Output spesifik (opsional):</p>
                       <div class="sub-chips">
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="digital-marketing" value="Social Media Management"><span>Social Media Management</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="digital-marketing" value="Content Strategy & Calendar"><span>Content Strategy &amp; Calendar</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="digital-marketing" value="Meta & TikTok Ads"><span>Meta &amp; TikTok Ads</span></label>
-                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="digital-marketing" value="Performance Marketing & Funnel"><span>Performance Marketing &amp; Funnel</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="digital-marketing" value="Social Media Management"><span data-i18n="deliv20">Social Media Management</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="digital-marketing" value="Content Strategy & Calendar"><span data-i18n="deliv21">Content Strategy &amp; Calendar</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="digital-marketing" value="Meta & TikTok Ads"><span data-i18n="deliv22">Meta &amp; TikTok Ads</span></label>
+                        <label class="sub-chip"><input type="checkbox" name="deliverables" data-parent="digital-marketing" value="Performance Marketing & Funnel"><span data-i18n="deliv23">Performance Marketing &amp; Funnel</span></label>
                       </div>
                     </div>
                   </div>
@@ -364,15 +368,16 @@
             </div>
 
             <div class="field">
-              <label class="field-label" for="projectSummary">Ceritakan singkat proyeknya <b aria-hidden="true">*</b></label>
-              <div class="quick-prompts" aria-label="Template cepat untuk membantu mengisi ringkasan">
-                <button type="button" class="prompt-btn" data-prompt="Kami ingin membuat website portfolio / website perusahaan yang rapi di mobile dan desktop hingga siap publish dengan domain sendiri.">Buat website portfolio / perusahaan</button>
-                <button type="button" class="prompt-btn" data-prompt="Kami membutuhkan jasa editing video Reels/TikTok atau video komersial yang menarik perhatian audiens untuk kampanye brand kami.">Editing video &amp; Reels</button>
-                <button type="button" class="prompt-btn" data-prompt="Kami membutuhkan desain grafis promosi dan perapihan identitas visual (logo, panduan warna, dan gaya konten) agar brand lebih konsisten.">Desain grafis &amp; branding</button>
-                <button type="button" class="prompt-btn" data-prompt="Kami akan meluncurkan produk baru dan membutuhkan foto produk serta materi iklan untuk media sosial.">Foto produk &amp; iklan</button>
+              <label class="field-label" for="projectSummary"><span data-i18n="summaryLabel">Ceritakan singkat proyeknya</span> <b aria-hidden="true">*</b></label>
+              <div class="quick-prompts" aria-label="Template cepat untuk membantu mengisi ringkasan" data-i18n-aria="promptsAria">
+                <button type="button" class="prompt-btn" data-prompt-key="prompt1" data-i18n="prompt1Label" data-prompt="Kami ingin membuat website portfolio / website perusahaan yang rapi di mobile dan desktop hingga siap publish dengan domain sendiri.">Buat website portfolio / perusahaan</button>
+                <button type="button" class="prompt-btn" data-prompt-key="prompt2" data-i18n="prompt2Label" data-prompt="Kami membutuhkan jasa editing video Reels/TikTok atau video komersial yang menarik perhatian audiens untuk kampanye brand kami.">Editing video &amp; Reels</button>
+                <button type="button" class="prompt-btn" data-prompt-key="prompt3" data-i18n="prompt3Label" data-prompt="Kami membutuhkan desain grafis promosi dan perapihan identitas visual (logo, panduan warna, dan gaya konten) agar brand lebih konsisten.">Desain grafis &amp; branding</button>
+                <button type="button" class="prompt-btn" data-prompt-key="prompt4" data-i18n="prompt4Label" data-prompt="Kami akan meluncurkan produk baru dan membutuhkan foto produk serta materi iklan untuk media sosial.">Foto produk &amp; iklan</button>
               </div>
               <textarea id="projectSummary" name="projectSummary" rows="4" maxlength="800"
                 placeholder="Ceritakan target, produk, atau jenis website/konten yang ingin dibuat."
+                data-i18n-placeholder="summaryPlaceholder"
                 aria-describedby="err-projectSummary hint-projectSummary" required></textarea>
               <div class="field-foot">
                 <p class="field-error" id="err-projectSummary" role="alert"></p>
@@ -383,42 +388,43 @@
 
           <!-- STEP 2: Rencana Proyek -->
           <fieldset class="step" data-step="2" hidden>
-            <legend class="step-title">Rencana proyek Anda</legend>
-            <p class="step-sub">Informasi singkat soal brand, anggaran, dan jadwal mulai.</p>
+            <legend class="step-title" data-i18n="step2Title">Rencana proyek Anda</legend>
+            <p class="step-sub" data-i18n="step2Sub">Informasi singkat soal brand, anggaran, dan jadwal mulai.</p>
 
             <div class="field-row">
               <div class="field">
-                <label class="field-label" for="brandName">Nama brand / bisnis <b aria-hidden="true">*</b></label>
+                <label class="field-label" for="brandName"><span data-i18n="brandLabel">Nama brand / bisnis</span> <b aria-hidden="true">*</b></label>
                 <input type="text" id="brandName" name="brandName" maxlength="120" autocomplete="organization"
-                  placeholder="Nama brand atau perusahaan Anda" aria-describedby="err-brandName" required>
+                  placeholder="Nama brand atau perusahaan Anda" data-i18n-placeholder="brandPlaceholder"
+                  aria-describedby="err-brandName" required>
                 <p class="field-error" id="err-brandName" role="alert"></p>
               </div>
               <div class="field">
-                <label class="field-label" for="brandLink">Instagram / website <span class="opt">opsional</span></label>
+                <label class="field-label" for="brandLink"><span data-i18n="brandLinkLabel">Instagram / website</span> <span class="opt" data-i18n="optionalTag">opsional</span></label>
                 <input type="text" id="brandLink" name="brandLink" maxlength="200"
-                  placeholder="@brand atau https://...">
+                  placeholder="@brand atau https://..." data-i18n-placeholder="brandLinkPlaceholder">
               </div>
             </div>
 
             <div class="field">
-              <span class="field-label" id="budgetLabel">Perkiraan anggaran <b aria-hidden="true">*</b></span>
+              <span class="field-label" id="budgetLabel"><span data-i18n="budgetLabel">Perkiraan anggaran</span> <b aria-hidden="true">*</b></span>
               <div class="option-grid" role="radiogroup" aria-labelledby="budgetLabel" aria-describedby="err-budget">
-                <label class="option-card"><input type="radio" name="budget" value="< Rp5 juta"><span><strong>&lt; Rp5 juta</strong><small>Kebutuhan satuan / cepat</small></span></label>
-                <label class="option-card"><input type="radio" name="budget" value="Rp5-15 juta"><span><strong>Rp5 - 15 juta</strong><small>Paket konten / website landing</small></span></label>
-                <label class="option-card"><input type="radio" name="budget" value="Rp15-50 juta"><span><strong>Rp15 - 50 juta</strong><small>Kampanye / website perusahaan / branding</small></span></label>
-                <label class="option-card"><input type="radio" name="budget" value="> Rp50 juta"><span><strong>&gt; Rp50 juta</strong><small>Produksi skala besar / retainer</small></span></label>
-                <label class="option-card is-wide"><input type="radio" name="budget" value="Belum tahu / ingin konsultasi"><span><strong>Belum tahu, ingin konsultasi</strong><small>Kami bantu rekomendasikan ruang lingkup yang pas</small></span></label>
+                <label class="option-card"><input type="radio" name="budget" value="< Rp5 juta"><span><strong data-i18n="budget1Title">&lt; Rp5 juta</strong><small data-i18n="budget1Sub">Kebutuhan satuan / cepat</small></span></label>
+                <label class="option-card"><input type="radio" name="budget" value="Rp5-15 juta"><span><strong data-i18n="budget2Title">Rp5 - 15 juta</strong><small data-i18n="budget2Sub">Paket konten / website landing</small></span></label>
+                <label class="option-card"><input type="radio" name="budget" value="Rp15-50 juta"><span><strong data-i18n="budget3Title">Rp15 - 50 juta</strong><small data-i18n="budget3Sub">Kampanye / website perusahaan / branding</small></span></label>
+                <label class="option-card"><input type="radio" name="budget" value="> Rp50 juta"><span><strong data-i18n="budget4Title">&gt; Rp50 juta</strong><small data-i18n="budget4Sub">Produksi skala besar / retainer</small></span></label>
+                <label class="option-card is-wide"><input type="radio" name="budget" value="Belum tahu / ingin konsultasi"><span><strong data-i18n="budget5Title">Belum tahu, ingin konsultasi</strong><small data-i18n="budget5Sub">Kami bantu rekomendasikan ruang lingkup yang pas</small></span></label>
               </div>
               <p class="field-error" id="err-budget" role="alert"></p>
             </div>
 
             <div class="field">
-              <span class="field-label" id="timelineLabel">Kapan ingin mulai? <b aria-hidden="true">*</b></span>
+              <span class="field-label" id="timelineLabel"><span data-i18n="timelineLabel">Kapan ingin mulai?</span> <b aria-hidden="true">*</b></span>
               <div class="chips" role="radiogroup" aria-labelledby="timelineLabel" aria-describedby="err-timeline">
-                <label class="chip"><input type="radio" name="timeline" value="Secepatnya (< 2 minggu)"><span>Secepatnya (&lt; 2 minggu)</span></label>
-                <label class="chip"><input type="radio" name="timeline" value="Dalam 1 bulan"><span>Dalam 1 bulan</span></label>
-                <label class="chip"><input type="radio" name="timeline" value="1-3 bulan lagi"><span>1-3 bulan lagi</span></label>
-                <label class="chip"><input type="radio" name="timeline" value="Fleksibel"><span>Fleksibel</span></label>
+                <label class="chip"><input type="radio" name="timeline" value="Secepatnya (< 2 minggu)"><span data-i18n="timeline1">Secepatnya (&lt; 2 minggu)</span></label>
+                <label class="chip"><input type="radio" name="timeline" value="Dalam 1 bulan"><span data-i18n="timeline2">Dalam 1 bulan</span></label>
+                <label class="chip"><input type="radio" name="timeline" value="1-3 bulan lagi"><span data-i18n="timeline3">1-3 bulan lagi</span></label>
+                <label class="chip"><input type="radio" name="timeline" value="Fleksibel"><span data-i18n="timeline4">Fleksibel</span></label>
               </div>
               <p class="field-error" id="err-timeline" role="alert"></p>
             </div>
@@ -426,27 +432,30 @@
 
           <!-- STEP 3: Kontak -->
           <fieldset class="step" data-step="3" hidden>
-            <legend class="step-title">Bagaimana kami menghubungi Anda?</legend>
-            <p class="step-sub">Data hanya dipakai untuk menindaklanjuti brief ini.</p>
+            <legend class="step-title" data-i18n="step3Title">Bagaimana kami menghubungi Anda?</legend>
+            <p class="step-sub" data-i18n="step3Sub">Data hanya dipakai untuk menindaklanjuti brief ini.</p>
 
             <div class="field">
-              <label class="field-label" for="fullName">Nama lengkap <b aria-hidden="true">*</b></label>
+              <label class="field-label" for="fullName"><span data-i18n="fullNameLabel">Nama lengkap</span> <b aria-hidden="true">*</b></label>
               <input type="text" id="fullName" name="fullName" maxlength="100" autocomplete="name"
-                placeholder="Nama Anda" aria-describedby="err-fullName" required>
+                placeholder="Nama Anda" data-i18n-placeholder="fullNamePlaceholder"
+                aria-describedby="err-fullName" required>
               <p class="field-error" id="err-fullName" role="alert"></p>
             </div>
 
             <div class="field-row">
               <div class="field">
-                <label class="field-label" for="whatsapp">Nomor WhatsApp <b aria-hidden="true">*</b></label>
+                <label class="field-label" for="whatsapp"><span data-i18n="whatsappLabel">Nomor WhatsApp</span> <b aria-hidden="true">*</b></label>
                 <input type="tel" id="whatsapp" name="whatsapp" maxlength="20" autocomplete="tel" inputmode="tel"
-                  placeholder="08xx atau +62..." aria-describedby="err-whatsapp" required>
+                  placeholder="08xx atau +62..." data-i18n-placeholder="whatsappPlaceholder"
+                  aria-describedby="err-whatsapp" required>
                 <p class="field-error" id="err-whatsapp" role="alert"></p>
               </div>
               <div class="field">
-                <label class="field-label" for="email">Email <b aria-hidden="true">*</b></label>
+                <label class="field-label" for="email"><span data-i18n="emailLabel">Email</span> <b aria-hidden="true">*</b></label>
                 <input type="email" id="email" name="email" maxlength="120" autocomplete="email"
-                  placeholder="nama@email.com" aria-describedby="err-email" required>
+                  placeholder="nama@email.com" data-i18n-placeholder="emailPlaceholder"
+                  aria-describedby="err-email" required>
                 <p class="field-error" id="err-email" role="alert"></p>
               </div>
             </div>
@@ -454,10 +463,10 @@
 
           <!-- STEP 4: Rekap -->
           <section class="step review" data-step="4" hidden aria-labelledby="reviewTitle">
-            <h2 class="step-title" id="reviewTitle">Rekap brief Anda</h2>
-            <p class="step-sub">Periksa sekali lagi sebelum dikirim ke tim NARA Creative.</p>
+            <h2 class="step-title" id="reviewTitle" data-i18n="step4Title">Rekap brief Anda</h2>
+            <p class="step-sub" data-i18n="step4Sub">Periksa sekali lagi sebelum dikirim ke tim NARA Creative.</p>
             <div id="reviewList" class="review-list"></div>
-            <p class="form-note">Dengan mengirim, Anda setuju dihubungi tim NARA terkait brief ini. Setiap brief dicatat sebagai baris baru di sistem kami.</p>
+            <p class="form-note" data-i18n="formNote">Dengan mengirim, Anda setuju dihubungi tim NARA terkait brief ini. Setiap brief dicatat sebagai baris baru di sistem kami.</p>
           </section>
 
           <!-- Status pengiriman -->
@@ -465,10 +474,10 @@
 
           <!-- Navigasi -->
           <div class="form-nav" id="formNav">
-            <button type="button" class="btn btn-ghost" id="btnBack" hidden>Kembali</button>
+            <button type="button" class="btn btn-ghost" id="btnBack" data-i18n="btnBack" hidden>Kembali</button>
             <button type="button" class="btn btn-solid" id="btnNext">Lanjut ke Rencana</button>
             <button type="submit" class="btn btn-solid" id="btnSubmit" hidden>
-              <span class="btn-label">Kirim Brief Sekarang</span>
+              <span class="btn-label" data-i18n="btnSubmit">Kirim Brief Sekarang</span>
               <span class="spinner" aria-hidden="true"></span>
             </button>
           </div>
@@ -476,18 +485,18 @@
 
         <!-- SUCCESS -->
         <div class="success" id="successView" hidden tabindex="-1" aria-labelledby="successTitle">
-          <p class="eyebrow eyebrow-dark"><span class="eyebrow-dot"></span>Brief diterima</p>
-          <h2 id="successTitle" class="success-title">Terima kasih, <em id="successName">...</em>.</h2>
-          <p class="success-sub">Brief Anda sudah tersimpan. Tim NARA akan meninjau ruang lingkup proyek dan menghubungi Anda dalam 1x24 jam kerja.</p>
+          <p class="eyebrow eyebrow-dark"><span class="eyebrow-dot"></span><span data-i18n="successEyebrow">Brief diterima</span></p>
+          <h2 id="successTitle" class="success-title"><span data-i18n="successGreeting">Terima kasih,</span> <em id="successName">...</em>.</h2>
+          <p class="success-sub" data-i18n="successSub">Brief Anda sudah tersimpan. Tim NARA akan meninjau ruang lingkup proyek dan menghubungi Anda dalam 1x24 jam kerja.</p>
           <div class="success-id">
-            <span>ID Brief</span>
+            <span data-i18n="successIdLabel">ID Brief</span>
             <strong id="successId">...</strong>
           </div>
           <div class="success-actions">
-            <a class="btn btn-solid" id="successWa" href="#" target="_blank" rel="noopener noreferrer">Konfirmasi via WhatsApp</a>
-            <a class="btn btn-ghost" href="https://naracreative.site/">Kembali ke Portfolio</a>
+            <a class="btn btn-solid" id="successWa" href="#" target="_blank" rel="noopener noreferrer" data-i18n="successWaBtn">Konfirmasi via WhatsApp</a>
+            <a class="btn btn-ghost" href="https://naracreative.site/" data-i18n="successPortfolioBtn">Kembali ke Portfolio</a>
           </div>
-          <button type="button" class="link-btn" id="btnNewBrief">Isi brief baru</button>
+          <button type="button" class="link-btn" id="btnNewBrief" data-i18n="btnNewBrief">Isi brief baru</button>
         </div>
 
       </div>
@@ -499,6 +508,6 @@
     <p><a href="https://naracreative.site/">naracreative.site</a></p>
   </footer>
 
-  <script src="app.js?v=8.1" defer></script>
+  <script src="app.js?v=9.0" defer></script>
 </body>
 </html>
